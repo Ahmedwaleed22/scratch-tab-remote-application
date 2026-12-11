@@ -8,7 +8,6 @@ import type {
   EditorWindowBounds,
   EditorWindowGeometry,
 } from '../dev/frontend/src/model/editor/application/window.js';
-import type { Package } from '../dev/frontend/src/model/updates/api/releases.js';
 
 type Expect<Condition extends true> = Condition;
 
@@ -21,5 +20,4 @@ export type FrontendTypeChecks = [
     IsEqual<ReturnType<ReturnType<typeof windowGeometry>['read']>, EditorWindowGeometry | null>
   >,
   Expect<IsEqual<Parameters<ReturnType<typeof windowGeometry>['write']>[0], EditorWindowBounds>>,
-  Expect<IsEqual<Package['version'], string | undefined>>,
 ];

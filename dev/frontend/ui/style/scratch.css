@@ -196,39 +196,6 @@
   }
 }
 
-.scratch-tab-updates {
-  padding: 12px;
-  color: rgb(var(--fg, 32 32 36));
-  font: 13px/1.5 system-ui;
-}
-.scratch-tab-updates p {
-  margin: 8px 0;
-  overflow-wrap: anywhere;
-}
-.scratch-tab-updates > div {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.scratch-tab-updates button {
-  min-height: 44px;
-  padding: 6px 12px;
-  border: 1px solid var(--line, #aaa);
-  border-radius: 6px;
-  color: inherit;
-  background: transparent;
-  font: inherit;
-  cursor: pointer;
-}
-.scratch-tab-updates button:disabled {
-  opacity: 0.5;
-  cursor: default;
-}
-.scratch-tab-updates button:focus-visible {
-  outline: 2px solid rgb(var(--accent-blue, 45 100 215));
-  outline-offset: 2px;
-}
-
 .scratch-tab-unsupported {
   flex: 1;
   min-height: 0;
@@ -273,29 +240,6 @@
 .scratch-tab-unsupported a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
-}
-
-.scratch-tab-card-actions button {
-  min-height: 28px;
-  padding: 4px 8px;
-  border: 1px solid var(--line, #aaa);
-  border-radius: 6px;
-  color: rgb(var(--fg, 32 32 36));
-  background: transparent;
-  font: 11px system-ui;
-  cursor: pointer;
-}
-.scratch-tab-card-actions button:hover {
-  background: rgb(var(--accent-blue, 45 100 215) / 0.1);
-}
-.scratch-tab-card-actions button:focus-visible {
-  outline: 2px solid rgb(var(--accent-blue, 45 100 215));
-  outline-offset: 2px;
-}
-@media (pointer: coarse) {
-  .scratch-tab-card-actions button {
-    min-height: 44px;
-  }
 }
 
 .scratch-tab-tabbar {

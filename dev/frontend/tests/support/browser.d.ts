@@ -8,9 +8,7 @@ export interface FixtureModules {
   '/main.js': typeof import('../../src/index.js');
   '/app/chat.js': typeof import('../../src/app/chat.js');
   '/app/editor.js': typeof import('../../src/app/editor.js');
-  '/app/updates.js': typeof import('../../src/app/updates.js');
   '/services/editorDocument.js': typeof import('../../src/services/editorDocument.js');
-  '/services/releaseVersion.js': typeof import('../../src/services/releaseVersion.js');
   '/adapters/windowGeometry.js': typeof import('../../src/adapters/windowGeometry.js');
   '/presenters/markdown.js': typeof import('../../src/presenters/markdown.js');
   'api/files.js': typeof import('../../src/api/files.js');
@@ -18,7 +16,6 @@ export interface FixtureModules {
   'api/directories.js': typeof import('../../src/api/directories.js');
   'services/fileTree.js': typeof import('../../src/services/fileTree.js');
   'state/fileTree.js': typeof import('../../src/state/fileTree.js');
-  'api/updates.js': typeof import('../../src/api/updates.js');
   'links.js': typeof import('../../src/links.js');
   'presenters/syntax.js': typeof import('../../src/presenters/syntax.js');
   'vendor/syntax.js': typeof import('../../src/vendor/syntax.js');
